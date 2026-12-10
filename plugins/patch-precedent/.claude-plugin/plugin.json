@@ -1,0 +1,9 @@
+{
+  "name": "patch-precedent",
+  "version": "0.1.0",
+  "description": "Before you ship a change to a game, find comparable changes other Steam games already shipped and see how players reacted, what happened to reviews and activity, and whether the studio walked it back.",
+  "author": { "name": "Velen" },
+  "license": "MIT",
+  "homepage": "https://wdeng123.github.io/patch-precedent/",
+  "repository": "https://github.com/wdeng123/patch-precedent-marketplace"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "wdeng123-plugins",
+  "owner": {
+    "name": "Velen"
+  },
+  "metadata": {
+    "description": "Velen's plugins for Coding for Media Studies: Patch Precedent, precedents for game changes from Steam."
+  },
+  "plugins": [
+    {
+      "name": "patch-precedent",
+      "description": "Before you ship a change to a game, find comparable changes other Steam games already shipped and see how they landed.",
+      "source": "./plugins/patch-precedent"
+    }
+  ]
+}
